@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore the Wave One in 3D and shop the FREQ. wireless audio collection.">
+  <meta name="theme-color" content="#080a12">
+  <title>FREQ. Audio — Sound in Motion</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/store.css">
+  <script src="/store.js" type="module"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h4l3-7 5 14 3-7h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.2"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.7 8.5c0 4.1-8.7 9.7-8.7 9.7S3.3 12.6 3.3 8.5a4.4 4.4 0 0 1 8.7-1.1 4.4 4.4 0 0 1 8.7 1.1Z"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2"/><path d="M5 20v-1a7 7 0 0 1 14 0v1"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-orbit" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="9" ry="4.5" transform="rotate(-35 12 12)"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2.5" y="7" width="16" height="10" rx="2"/><path d="M21.5 10v4M7 12h6"/></symbol>
+    <symbol id="i-bluetooth" viewBox="0 0 24 24"><path d="m6 7 12 10-6 5V2l6 5L6 17"/></symbol>
+    <symbol id="i-frequency" viewBox="0 0 24 24"><path d="M3 10v4m4-7v10m5-14v18m5-14v10m4-7v4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+  <a href="#collection" class="skip-link">Skip to products</a>
+  <header class="header" id="top">
+    <div class="shell header-inner">
+      <a class="logo" href="#top" aria-label="FREQ. Audio, home"><svg aria-hidden="true"><use href="#i-wave"></use></svg><span>FREQ<span class="logo-period">.</span></span></a>
+      <nav class="navigation" aria-label="Main navigation"><a href="#collection">Collection</a><a href="#technology">Technology</a></nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" data-open="search" aria-label="Search"><svg aria-hidden="true"><use href="#i-search"></use></svg></button>
+        <button class="icon-button" type="button" data-open="saved" aria-label="Saved products"><svg aria-hidden="true"><use href="#i-heart"></use></svg></button>
+        <button class="icon-button account-icon" type="button" data-open="account" aria-label="Account and orders"><svg aria-hidden="true"><use href="#i-user"></use></svg></button>
+        <button class="icon-button bag-button" type="button" data-open="bag" aria-label="Bag, 0 items"><svg aria-hidden="true"><use href="#i-bag"></use></svg><span id="bag-count" aria-hidden="true">0</span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span></span> WIRELESS AUDIO</p>
+          <h1 id="hero-title">SOUND IN<br><em>MOTION.</em></h1>
+          <p class="hero-description">Meet Wave One. Immersive wireless sound made to move with you.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#collection">Shop the collection</a>
+            <button class="button button-ghost spin-button" type="button" id="spin-model"><svg aria-hidden="true"><use href="#i-orbit"></use></svg> Spin in 3D</button>
+          </div>
+        </div>
+        <div class="hero-art" id="hero-art">
+          <div class="orbit-system" aria-hidden="true"><i></i><i></i><i></i><i></i><b></b></div>
+          <div id="model-art" class="model-art" tabindex="0" role="img" aria-label="3D model of Wave One headphones. Drag or use the Left and Right arrow keys to rotate.">
+            <img id="model-fallback" class="model-fallback" src="/assets/hero.webp" alt="" fetchpriority="high">
+          </div>
+          <div class="model-label"><b>WAVE ONE</b><span>GRAPHITE / WIRELESS</span></div>
+          <div class="model-hint" aria-hidden="true"><svg aria-hidden="true"><use href="#i-orbit"></use></svg><span>DRAG TO ROTATE</span></div>
+        </div>
+        <a class="scroll-cue" href="#collection"><span></span> SCROLL TO EXPLORE</a>
+      </div>
+    </section>
+    <section class="spec-bar" aria-label="Wave One specifications">
+      <div class="shell spec-inner">
+        <div class="spec"><svg aria-hidden="true"><use href="#i-frequency"></use></svg><div><b>Adaptive ANC</b><span>Active noise cancellation</span></div></div>
+        <div class="spec"><svg aria-hidden="true"><use href="#i-battery"></use></svg><div><b>60-hour battery</b><span>Playback on a single charge</span></div></div>
+        <div class="spec"><svg aria-hidden="true"><use href="#i-bluetooth"></use></svg><div><b>Bluetooth 5.4</b><span>Wireless listening</span></div></div>
+      </div>
+    </section>
+    <section class="shell collection" id="collection" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <div><p class="eyebrow section-eyebrow"><span></span> THE COLLECTION</p><h2 id="collection-title">Find your <em>frequency.</em></h2></div>
+        <div id="filters" class="filters" aria-label="Product categories">
+          <button type="button" class="filter active" data-category="All" aria-pressed="true">All gear</button>
+          <button type="button" class="filter" data-category="Headphones" aria-pressed="false">Headphones</button>
+          <button type="button" class="filter" data-category="Earbuds" aria-pressed="false">Earbuds</button>
+          <button type="button" class="filter" data-category="Speakers" aria-pressed="false">Speakers</button>
+        </div>
+      </div>
+      <div class="catalog-tools" id="catalog-tools" hidden>
+        <p id="catalog-summary" role="status"></p>
+        <label for="sort-products">Sort <select id="sort-products"><option value="featured">Featured</option><option value="price-low">Price, low to high</option><option value="price-high">Price, high to low</option></select></label>
+      </div>
+      <div class="product-grid" id="products" aria-live="polite"><p class="muted">Loading the collection…</p></div>
+    </section>
+    <section class="shell technology" id="technology" aria-labelledby="technology-title">
+      <div class="feature">
+        <div class="feature-copy">
+          <p class="eyebrow section-eyebrow"><span></span> WAVE ONE TECHNOLOGY</p>
+          <h2 id="technology-title">The world<br>can wait.</h2>
+          <p>Adaptive noise cancellation keeps the focus on the track. A soft, cushioned fit makes long sessions feel easy.</p>
+          <button type="button" class="button button-primary" data-product="wave-one">Explore Wave One</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="logo" href="#top" aria-label="FREQ. Audio, back to top"><svg aria-hidden="true"><use href="#i-wave"></use></svg><span>FREQ<span class="logo-period">.</span></span></a>
+      <nav aria-label="Footer navigation"><a href="#collection">Collection</a><a href="#technology">Technology</a><button type="button" data-open="orders">Order history</button></nav>
+      <span>FREQ. Audio · Demo storefront</span>
+    </div>
+  </footer>
+  <dialog id="panel" class="panel" aria-labelledby="panel-title">
+    <div class="panel-header"><h2 id="panel-title"></h2><button type="button" class="icon-button" id="close-panel" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"></use></svg></button></div>
+    <div class="panel-body" id="panel-body"></div>
+  </dialog>
+  <div class="toast" id="toast" aria-live="polite" role="status"></div>
+  <noscript><p class="noscript">Enable JavaScript to browse products and use the demo checkout.</p></noscript>
+</body>
+</html>
